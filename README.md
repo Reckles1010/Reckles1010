@@ -1,7 +1,7 @@
 <!-- ======================= CABECERA ======================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hola,%20soy%20Berta%20Flores&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Full%20Stack&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:5b21b6,100:7c3aed&height=220&section=header&text=Hola,%20soy%20Berta%20Flores&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Full%20Stack&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Construyo+apps+web+y+de+escritorio;Aprendiendo+cada+d%C3%ADa+algo+nuevo;Abierto+a+colaborar+en+proyectos" alt="Typing SVG" />
