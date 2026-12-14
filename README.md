@@ -4,13 +4,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hola,%20soy%20Berta%20Flores&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Desarrollador%20Full%20Stack&descAlignY=58&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Construyo+apps+web+y+de+escritorio;Me+encanta+Python+y+Java;Aprendiendo+cada+d%C3%ADa+algo+nuevo;Abierto+a+colaborar+en+proyectos" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=640&lines=Construyo+apps+web+y+de+escritorio;Aprendiendo+cada+d%C3%ADa+algo+nuevo;Abierto+a+colaborar+en+proyectos" alt="Typing SVG" />
 </a>
 
 <br/>
 
-![Visitas](https://komarev.com/ghpvc/?username=TU_USUARIO&label=Visitas&color=0e75b6&style=flat-square)
-![Seguidores](https://img.shields.io/github/followers/TU_USUARIO?label=Seguidores&style=flat-square&color=38bdf8)
+![Visitas](https://komarev.com/ghpvc/?username=Reckles1010&label=Visitas&color=0e75b6&style=flat-square)
+![Seguidores](https://img.shields.io/github/followers/Reckles1010?label=Seguidores&style=flat-square&color=38bdf8)
 ![Estado](https://img.shields.io/badge/Estado-Disponible-22c55e?style=flat-square)
 
 </div>
@@ -44,6 +44,7 @@
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" />
   <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" />
+  <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />
 </p>
 
 ### Datos y visualización
