@@ -66,11 +66,12 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| 👟 **MERCURY** | Tienda de zapatillas con carrito, registro de clientes y un **Custom Lab** para personalizar zapatillas y calcetines | ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) ![Odoo](https://img.shields.io/badge/-Odoo-714B67?logo=odoo&logoColor=white&style=flat-square) | Pipeline de datos y dashboard interactivo con análisis, visualizaciones y modelos de ML | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) 
+| 👟 **MERCURY** | Tienda de zapatillas con carrito, registro de clientes y un **Custom Lab** para personalizar zapatillas y calcetines | ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) ![Odoo](https://img.shields.io/badge/-Odoo-714B67?logo=odoo&logoColor=white&style=flat-square) |
+| 📊 **Sneaker Factory** | Pipeline de datos y dashboard interactivo con análisis, visualizaciones y modelos de ML | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) |
 | 🤝 **CRM** | Aplicación de gestión de clientes con backend en Java, interfaz web y base de datos MySQL | ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square) |
 | ⏳ **...** | Más proyectos en camino | ✨ |
 
-> 🔗 Enlaces a tus repositorios: `[MERCURY](https://github.com/Reckles1010/SneakerFactory)`
+> 🔗 Enlaces a tus repositorios: `[MERCURY/SneakerFactory](https://github.com/Reckles1010/SneakerFactory)`
 > 🔗 Enlaces a tus repositorios: `[PuntosSuspensivos](https://github.com/Reckles1010/PuntosSuspensivos)`
 
 ---
@@ -96,7 +97,6 @@
 - [ ] Desarrollar dashboards de datos con Python
 - [ ] Dominar Spring Boot y arquitectura de microservicios
 - [ ] Desplegar proyectos con Docker
-- [ ] Conseguir mis prácticas como desarrollador
 
 ---
 
