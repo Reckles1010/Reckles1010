@@ -19,12 +19,12 @@
 
 ## 👋 Sobre mí
 
-- 🎓 Estudiante de **2º de DAM** (Desarrollo de Aplicaciones Multiplataforma)
-- 💻 Me muevo entre el **backend, las bases de datos y el análisis de datos**
+- 🎓 Software Engineer
+- 💻 Me muevo entre el **backend, frontend, bases de datos y el análisis de datos**
 - 🛠️ Ahora mismo trabajando en una **tienda web con personalizador** y en un **dashboard de datos** con Python
 - ☕ Aprendiendo **Spring Boot, microservicios y Docker**
 - 🌱 Siempre con ganas de mejorar y de aprender haciendo proyectos reales
-- 📫 Puedes escribirme a: **tu-correo@ejemplo.com**
+- 📫 Puedes escribirme a: **bertadiazflores@gmail.com**
 
 ---
 
@@ -65,13 +65,12 @@
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| 👟 **MERCURY** | Tienda de zapatillas con carrito, registro de clientes y un **Custom Lab** para personalizar zapatillas y calcetines | ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) ![Odoo](https://img.shields.io/badge/-Odoo-714B67?logo=odoo&logoColor=white&style=flat-square) |
-| 📊 **Sneaker Factory** | Pipeline de datos y dashboard interactivo con análisis, visualizaciones y modelos de ML | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) |
-| 🧩 **Roadmap ERP Java** | Arquitectura de ERP con microservicios; mi parte es el módulo de **Gestión** | ![Spring](https://img.shields.io/badge/-Spring%20Boot-6DB33F?logo=springboot&logoColor=white&style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat-square) |
+| 👟 **MERCURY** | Tienda de zapatillas con carrito, registro de clientes y un **Custom Lab** para personalizar zapatillas y calcetines | ![Node](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) ![Odoo](https://img.shields.io/badge/-Odoo-714B67?logo=odoo&logoColor=white&style=flat-square) | Pipeline de datos y dashboard interactivo con análisis, visualizaciones y modelos de ML | ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square) ![Streamlit](https://img.shields.io/badge/-Streamlit-FF4B4B?logo=streamlit&logoColor=white&style=flat-square) ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=flat-square) 
 | 🤝 **CRM** | Aplicación de gestión de clientes con backend en Java, interfaz web y base de datos MySQL | ![Java](https://img.shields.io/badge/-Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black&style=flat-square) |
 | ⏳ **...** | Más proyectos en camino | ✨ |
 
-> 🔗 Añade aquí los enlaces a tus repositorios: `[MERCURY](https://github.com/TU_USUARIO/mercury)`
+> 🔗 Enlaces a tus repositorios: `[MERCURY](https://github.com/Reckles1010/SneakerFactory)`
+> 🔗 Enlaces a tus repositorios: `[PuntosSuspensivos](https://github.com/Reckles1010/PuntosSuspensivos)`
 
 ---
 
@@ -104,10 +103,10 @@
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/TU_USUARIO">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://www.linkedin.com/in/Berta Díaz Flores">
+  <img src="www.linkedin.com/in/berta-díaz-flores-381524175" />
 </a>
-<a href="mailto:tu-correo@ejemplo.com">
+<a href="mailto:bertadiazflores@gmail.com">
   <img src="https://img.shields.io/badge/Correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://TU_PORTFOLIO.com">
